@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LaunchKit - Pricing Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="pricing-section">
+
+        <h1>Choose Your Plan</h1>
+        <p class="subtitle">
+            Simple pricing for everyone. Choose the plan that works for you.
+        </p>
+
+        <!-- Monthly and Yearly Toggle -->
+        <div class="toggle-container">
+
+            <button class="toggle-btn active"
+                    id="monthly-btn"
+                    aria-pressed="true">
+                Monthly
+            </button>
+
+            <button class="toggle-btn"
+                    id="yearly-btn"
+                    aria-pressed="false">
+                Yearly
+            </button>
+
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-cards">
+
+            <!-- Starter Plan -->
+            <article class="card">
+
+                <h2>Starter</h2>
+
+                <p class="description">For beginners</p>
+
+                <p class="price"
+                   data-monthly="199"
+                   data-yearly="1990">
+                    ₹199
+                </p>
+
+                <p class="price-label">per month</p>
+
+                <ul>
+                    <li>Basic tools</li>
+                    <li>5 projects</li>
+                    <li>Email support</li>
+                </ul>
+
+                <button class="plan-btn">Get Started</button>
+
+            </article>
+
+            <!-- Popular Plan -->
+            <article class="card popular">
+
+                <span class="ribbon">Popular</span>
+
+                <h2>Pro</h2>
+
+                <p class="description">For growing creators</p>
+
+                <p class="price"
+                   data-monthly="399"
+                   data-yearly="3990">
+                    ₹399
+                </p>
+
+                <p class="price-label">per month</p>
+
+                <ul>
+                    <li>All basic features</li>
+                    <li>Unlimited projects</li>
+                    <li>Priority support</li>
+                </ul>
+
+                <button class="plan-btn">Get Started</button>
+
+            </article>
+
+            <!-- Premium Plan -->
+            <article class="card">
+
+                <h2>Premium</h2>
+
+                <p class="description">For professionals</p>
+
+                <p class="price"
+                   data-monthly="699"
+                   data-yearly="6990">
+                    ₹699
+                </p>
+
+                <p class="price-label">per month</p>
+
+                <ul>
+                    <li>All Pro features</li>
+                    <li>Team tools</li>
+                    <li>24/7 support</li>
+                </ul>
+
+                <button class="plan-btn">Get Started</button>
+
+            </article>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
